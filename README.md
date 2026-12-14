@@ -1,6 +1,6 @@
 # RetroPet — Terms of Service
 
-**Effective date:** 15 August 2026
+**Effective date:** 14 December 2026
 
 These Terms govern your use of the RetroPet mobile app ("RetroPet"). By using
 RetroPet you agree to these Terms. If you do not agree, do not use the app.
@@ -33,6 +33,13 @@ and/or subscriptions.
   cancel them in your App Store / Google Play account settings.
 - Except where required by law or store policy, purchases are **non-refundable**.
   Refund requests are handled by the relevant store.
+- **Gifts.** You can buy a friend a gift with coins or real money. A gift goes to
+  your friend's account, never to yours, and cannot be exchanged for money or for
+  other items. If the store refunds a gift you paid for, whatever is left of it is
+  removed from your friend's account, and gifts with real money may be suspended on
+  your account. If a paid gift cannot reach your friend, it stays as a voucher you
+  can give to another friend without paying again; a voucher ends with your account.
+  Gifts received with real money cannot be passed on to other players.
 - You can restore eligible purchases in **Settings → Restore Purchases**.
 
 ## 4. Your pet may die
